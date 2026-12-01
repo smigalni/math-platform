@@ -109,8 +109,10 @@ const tasks=[
  {id:"3.1.7",title:"Fra nullpunkter til faktorform",topic:"Faktorisering",body:'En andregradsfunksjon har nullpunktene x = −1 og x = 3, og grafen går gjennom punktet (0, −6).<br><br>Bestem funksjonsuttrykket på faktorform.',answer:"f(x) = a(x + 1)(x − 3). Siden f(0) = −3a = −6, får vi a = 2. Dermed f(x) = 2(x + 1)(x − 3).",focus:"Velger eleven faktorform fordi nullpunktene er oppgitt? Klarer eleven å bestemme konstanten ved å bruke punktet?",source:"Kilde: tmatte · Oppgave 3.1.7 (tilpasset oppgavevisning)"},
  {id:"3.3.1",title:"Skjæringspunkt mellom to grafer",topic:"Funksjoner og likninger",body:'Vi har funksjonene <div class="math">f(x) = x² − 4 &nbsp;&nbsp; g(x) = 2x − 4</div>a) Tegn begge grafene i samme koordinatsystem.<br>b) Les av omtrent hvor grafene skjærer hverandre.<br>c) Finn skjæringspunktene nøyaktig ved å løse f(x) = g(x).',answer:"x² − 4 = 2x − 4 ⇒ x(x − 2) = 0. Dermed x = 0 eller x = 2. Skjæringspunktene er (0, −4) og (2, 0).",focus:"Forstår eleven at skjæringspunktenes x-koordinater finnes ved å sette funksjonene lik hverandre?",source:"Kilde: tmatte · Ny pilotoppgave 3.3.1"}
 ];
-const outcomes={};
+const OUTCOME_KEY="math-platform-elev5-outcomes-v1";
 const HISTORY_KEY="math-platform-elev5-history-v1";
+let outcomes={};
+try{outcomes=JSON.parse(localStorage.getItem(OUTCOME_KEY)||"{}");if(!outcomes||typeof outcomes!=="object"||Array.isArray(outcomes))outcomes={}}catch(e){outcomes={}}
 let historyEntries=[];
 try{historyEntries=JSON.parse(localStorage.getItem(HISTORY_KEY)||"[]")}catch(e){historyEntries=[]}
 let current=0, selectedOutcome="";
@@ -147,8 +149,9 @@ function render(){
 }
 function save(){
  if(!selectedOutcome){$("saved").textContent="Velg et resultat først.";return}
- outcomes[tasks[current].id]={outcome:selectedOutcome,note:$("observation").value.trim()};
- $("saved").textContent="Lagret";
+ outcomes[tasks[current].id]={outcome:selectedOutcome,note:$("observation").value.trim(),updatedAt:new Date().toISOString()};
+ try{localStorage.setItem(OUTCOME_KEY,JSON.stringify(outcomes));$("saved").textContent="Lagret på denne enheten."}
+ catch(e){$("saved").textContent="Kunne ikke lagre lokalt. Notatet er ikke varig lagret.";return}
  renderNavOnly();
 }
 function renderNavOnly(){

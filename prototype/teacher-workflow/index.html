@@ -121,6 +121,7 @@ function renderNavOnly(){
  document.querySelectorAll(".task-chip").forEach(b=>b.addEventListener("click",()=>{current=Number(b.dataset.index);render()}));
 }
 function showSummary(){
+ if(document.body.classList.contains("student"))return;
  $("summary").classList.add("show");
  document.querySelector(".task-card").style.display="none";
  document.querySelector(".record").style.display="none";

@@ -42,6 +42,44 @@ It is a teacher tool with a focused student-facing task view, not a student lear
 3. Select follow-up tasks or write a homework recommendation.
 4. Preserve the session record for the next lesson.
 
+
+## 3.1 Learner history and assessment records — required product capability
+
+The learner profile must become a durable, structured teacher journal. Information currently captured in Chat B (learner context, assessment tasks, results and teaching observations) must have a natural home in the product.
+
+The profile/history should support:
+
+- **Learner context:** course, current level, goals, relevant learning preferences and teacher-provided background that affects teaching. Keep factual context separate from the teacher's interpretation.
+- **Assessments:** assessment name/type, date, subject/course, chapters or topics covered, result/grade when available, and an optional overall teacher comment.
+- **Task-level evidence:** link each assessment item to its stable task ID or source reference; record whether the learner solved it, partially solved it, could not solve it, and the specific method/error observed. Do not require the teacher to re-enter task text that already exists in the task bank or book repository.
+- **Lesson observations:** record what the learner did independently, what hints were needed, what required explanation, recurring misconceptions, and changes over time.
+- **Teacher assessment:** allow a concise professional interpretation, clearly distinguished from the observed evidence.
+- **Follow-up:** convert identified gaps into next-lesson topics, selected tasks or homework recommendations.
+
+The teacher must be able to open the learner profile before a lesson and quickly answer:
+1. What has this learner been working on?
+2. What did they demonstrate in the latest assessment?
+3. Which specific tasks or concepts caused difficulty?
+4. What has improved, persisted or regressed?
+5. What should we do next?
+
+### Data model implications
+
+Add/plan for these related records:
+
+- **Assessment:** learner, date, title/type, course, chapter/topic coverage, overall result and teacher comment.
+- **AssessmentItem:** assessment, task reference, topic, observed result, error/misconception and teacher note.
+- **LearnerContextEntry:** dated context note with category and author/source, so context can be updated without silently overwriting history.
+- **ProgressEvidence:** dated evidence linked to an assessment item, lesson attempt or observation.
+- **Follow-up:** next step linked to the evidence that motivated it.
+
+Assessment records and lesson records should share the same task references and topic taxonomy. This makes it possible to see a learner's development across tests and ordinary lessons rather than keeping separate, disconnected notes.
+
+### Pilot boundary
+
+For the current pilot, demonstrate the information architecture with anonymised/sample data only. Do not build a full assessment editor or import real student records yet. The important pilot test is whether the teacher can find and understand learner context, assessment history and task-level evidence from one learner profile.
+
+
 ## 3. Prototype screens
 
 ### A. Learner overview

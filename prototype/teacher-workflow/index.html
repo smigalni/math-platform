@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math Platform – Teacher Workflow Pilot</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033;background:#f4f6fa;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,textarea{font:inherit}button{cursor:pointer}
+.topbar{height:58px;background:#172033;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.brand{font-weight:750;letter-spacing:.2px}.tag{font-size:12px;color:#c7d2e5;border:1px solid #536078;padding:5px 9px;border-radius:20px}
+.shell{max-width:1180px;margin:26px auto;padding:0 20px}.crumb{font-size:13px;color:#667085;margin-bottom:16px}
+.header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}.header h1{font-size:25px;margin:0 0 5px}.muted{color:#697386;font-size:14px}.button{border:1px solid #d5dbe5;background:#fff;color:#273449;border-radius:9px;padding:9px 13px;font-weight:650}.button.primary{background:#2458c6;color:#fff;border-color:#2458c6}.button:disabled{opacity:.4;cursor:not-allowed}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid #e2e7ef;border-radius:13px;padding:18px;box-shadow:0 2px 8px #1b2a4408}
+.panel h2{font-size:15px;margin:0 0 14px}.profile{display:flex;align-items:center;gap:11px;margin-bottom:15px}.avatar{width:40px;height:40px;border-radius:50%;background:#e5edff;color:#2458c6;display:grid;place-items:center;font-weight:800}
+.profile strong{display:block;font-size:14px}.profile small{color:#798397}.goal{padding:10px 0;border-top:1px solid #edf0f5;font-size:13px;display:flex;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:#e0a12f;margin-top:5px;flex:none}.note{background:#f6f8fc;border-radius:9px;padding:11px;font-size:13px;line-height:1.5;color:#4c586d;margin-top:12px}
+.main{display:flex;flex-direction:column;gap:16px}.lesson-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.lesson-head h2{margin:0}.progress{font-size:12px;color:#667085}
+.task-nav{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 0}.task-chip{border:1px solid #dce2eb;background:#fff;border-radius:8px;padding:7px 10px;font-size:12px;color:#526075}.task-chip.active{background:#eaf0ff;border-color:#7d9ce7;color:#194aa9}.task-chip.done:after{content:" ✓";color:#16834a;font-weight:800}
+.task-card{border:1px solid #e1e6ef;border-radius:12px;overflow:hidden}.task-top{padding:15px 18px;background:#fafbfe;border-bottom:1px solid #e9edf3;display:flex;justify-content:space-between;gap:10px}.task-id{font-size:12px;font-weight:750;color:#2458c6}.task-title{font-weight:750;margin-top:4px}.task-body{padding:22px 20px;min-height:170px;font-size:16px;line-height:1.7}.math{font-family:Georgia,serif;font-size:21px;text-align:center;margin:18px 0;color:#111827}.task-foot{padding:13px 18px;border-top:1px solid #edf0f5;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mode{display:flex;align-items:center;gap:8px;font-size:12px;color:#697386}.mode input{accent-color:#2458c6}
+.teacher-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.teacher-only{border:1px dashed #cbd5e1;border-radius:10px;padding:14px;background:#fbfcff}.teacher-only h3{font-size:13px;margin:0 0 7px}.teacher-only p{font-size:13px;color:#5f6b7d;margin:0;line-height:1.55}
+.record h2{margin-bottom:5px}.record p{margin:0 0 12px;font-size:13px;color:#697386}.outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.outcome{border:1px solid #dce2eb;border-radius:9px;background:#fff;padding:11px 8px;text-align:center;font-size:12px;font-weight:650;color:#536075}.outcome.selected{border-color:#2458c6;background:#edf3ff;color:#194aa9;box-shadow:inset 0 0 0 1px #2458c6}
+textarea{width:100%;resize:vertical;min-height:65px;border:1px solid #dce2eb;border-radius:9px;padding:10px;margin-top:12px;font-size:13px;line-height:1.5;color:#273449}textarea:focus{outline:2px solid #b9cdfa;border-color:#7396e6}
+.record-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.saved{font-size:12px;color:#16834a}
+.summary{display:none}.summary.show{display:block}.summary-list{display:grid;gap:8px}.summary-row{display:flex;justify-content:space-between;gap:12px;padding:10px;border:1px solid #edf0f5;border-radius:8px;font-size:13px}.pill{font-size:11px;padding:4px 7px;border-radius:20px;background:#f0f2f6;color:#596579;white-space:nowrap}.nextstep{margin-top:12px;padding:13px;background:#f2f6ff;border-radius:9px;font-size:13px;line-height:1.5;color:#344b75}
+.student-banner{display:none;background:#fff7e6;border:1px solid #f2d49a;color:#79510c;border-radius:9px;padding:10px 13px;font-size:13px;margin-bottom:12px}
+body.student .student-banner{display:block}body.student .teacher-private{display:none!important}body.student .layout{grid-template-columns:1fr}body.student .sidebar{display:none}
+@media(max-width:780px){.layout{grid-template-columns:1fr}.sidebar{order:2}.teacher-grid{grid-template-columns:1fr}.outcomes{grid-template-columns:repeat(2,1fr)}.header{flex-direction:column}.topbar{padding:0 15px}.shell{padding:0 12px;margin:16px auto}.task-foot{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand">∑ Math Platform</div><div class="tag">WORKFLOW PROTOTYPE · DEMO DATA</div></header>
+<div class="shell">
+  <div class="crumb">Lærerområde / Elevoversikt / Undervisningsøkt</div>
+  <div class="header"><div><h1>Undervisningsøkt</h1><div class="muted">T-matte · Kapittel 1–3 · 1. desember 2026</div></div><button class="button" id="summaryTop">Se øktoppsummering</button></div>
+  <div class="student-banner">Elevvisning er aktiv. Lærerens notater, vurderinger og fasit er skjult.</div>
+  <div class="layout">
+    <aside class="sidebar panel">
+      <h2>Elevprofil</h2>
+      <div class="profile"><div class="avatar">E5</div><div><strong>Elev 5</strong><small>Anonymisert pilotprofil</small></div></div>
+      <div class="muted" style="margin-bottom:9px">Aktuelle læringsmål</div>
+      <div class="goal"><span class="dot"></span><span>Tegne andregradsfunksjoner for hånd fra verditabell.</span></div>
+      <div class="goal"><span class="dot"></span><span>Koble faktorform og ekstremalform til grafiske egenskaper.</span></div>
+      <div class="goal"><span class="dot"></span><span>Forklare skjæringspunkt og enkel numerisk metode.</span></div>
+      <div class="note"><strong>Sist observert</strong><br>Rutineoppgaver går raskt. Trenger mer trening i å tegne parabel uten digital hjelp og velge metode selvstendig.</div>
+      <div class="teacher-private" style="margin-top:15px"><div class="muted">Pilotregel</div><div style="font-size:12px;color:#697386;margin-top:5px">Kun syntetiske data. Ingen ekte elevopplysninger lagres.</div></div>
+    </aside>
+    <main class="main">
+      <section class="panel">
+        <div class="lesson-head"><div><h2>Oppgaver i økten</h2><div class="progress" id="progress">Oppgave 1 av 3</div></div><label class="mode"><input id="studentMode" type="checkbox"> Elevvisning</label></div>
+        <div class="task-nav" id="taskNav"></div>
+      </section>
+      <section class="task-card">
+        <div class="task-top"><div><div class="task-id" id="taskId"></div><div class="task-title" id="taskTitle"></div></div><span class="pill" id="taskTopic"></span></div>
+        <div class="task-body" id="taskBody"></div>
+        <div class="teacher-private" style="padding:0 18px 16px">
+          <div class="teacher-grid">
+            <div class="teacher-only"><h3>Lærerfasit</h3><p id="answer"></p></div>
+            <div class="teacher-only"><h3>Lærerens fokus</h3><p id="focus"></p></div>
+          </div>
+        </div>
+        <div class="task-foot"><span class="muted" id="source"></span><div style="display:flex;gap:8px"><button class="button" id="prev">Forrige</button><button class="button primary" id="next">Neste oppgave →</button></div></div>
+      </section>
+      <section class="panel record teacher-private">
+        <h2>Registrer elevens arbeid</h2><p>Velg det som best beskriver elevens arbeid med denne oppgaven.</p>
+        <div class="outcomes" id="outcomes">
+          <button class="outcome" data-value="Selvstendig">Klarte selv</button>
+          <button class="outcome" data-value="Hint">Med hint</button>
+          <button class="outcome" data-value="Forklaring">Trengte forklaring</button>
+          <button class="outcome" data-value="Ikke mestret">Ikke mestret</button>
+        </div>
+        <textarea id="observation" placeholder="Kort observasjon (valgfritt): Hva var vanskelig? Hvilken feil eller strategi la du merke til?"></textarea>
+        <div class="record-actions"><span class="saved" id="saved"></span><button class="button primary" id="save">Lagre observasjon</button></div>
+      </section>
+      <section class="panel summary" id="summary">
+        <div class="lesson-head"><h2>Oppsummering av økten</h2><button class="button" id="backToLesson">Tilbake til økten</button></div>
+        <div class="summary-list" id="summaryList" style="margin-top:14px"></div>
+        <div class="nextstep" id="nextStep"></div>
+      </section>
+    </main>
+  </div>
+</div>
+<script>
+const tasks=[
+ {id:"3.1.4",title:"Tegn en andregradsfunksjon",topic:"Graf og verditabell",body:'Vi har funksjonen <div class="math">f(x) = x² − 4</div>Lag en verditabell for noen x-verdier. Bruk tabellen til å tegne grafen for hånd. Marker nullpunktene og bunnpunktet.',answer:"Nullpunktene er x = −2 og x = 2. Bunnpunktet er (0, −4). Grafen er en parabel som vender oppover.",focus:"Kan eleven lage en symmetrisk verditabell og bruke den til å tegne grafen uten digital hjelp?",source:"Kilde: tmatte · Oppgave 3.1.4"},
+ {id:"3.1.7",title:"Fra nullpunkter til faktorform",topic:"Faktorisering",body:'En andregradsfunksjon har nullpunktene x = −1 og x = 3, og grafen går gjennom punktet (0, −6).<br><br>Bestem funksjonsuttrykket på faktorform.',answer:"f(x) = a(x + 1)(x − 3). Siden f(0) = −3a = −6, får vi a = 2. Dermed f(x) = 2(x + 1)(x − 3).",focus:"Velger eleven faktorform fordi nullpunktene er oppgitt? Klarer eleven å bestemme konstanten ved å bruke punktet?",source:"Kilde: tmatte · Oppgave 3.1.7 (tilpasset oppgavevisning)"},
+ {id:"3.3.1",title:"Skjæringspunkt mellom to grafer",topic:"Funksjoner og likninger",body:'Vi har funksjonene <div class="math">f(x) = x² − 4 &nbsp;&nbsp; g(x) = 2x − 4</div>a) Tegn begge grafene i samme koordinatsystem.<br>b) Les av omtrent hvor grafene skjærer hverandre.<br>c) Finn skjæringspunktene nøyaktig ved å løse f(x) = g(x).',answer:"x² − 4 = 2x − 4 ⇒ x(x − 2) = 0. Dermed x = 0 eller x = 2. Skjæringspunktene er (0, −4) og (2, 0).",focus:"Forstår eleven at skjæringspunktenes x-koordinater finnes ved å sette funksjonene lik hverandre?",source:"Kilde: tmatte · Ny pilotoppgave 3.3.1"}
+];
+const outcomes={};
+let current=0, selectedOutcome="";
+const $=id=>document.getElementById(id);
+function render(){
+ const t=tasks[current];
+ $("taskId").textContent="OPPGAVE "+t.id;
+ $("taskTitle").textContent=t.title;
+ $("taskTopic").textContent=t.topic;
+ $("taskBody").innerHTML=t.body;
+ $("answer").textContent=t.answer;
+ $("focus").textContent=t.focus;
+ $("source").textContent=t.source;
+ $("progress").textContent="Oppgave "+(current+1)+" av "+tasks.length;
+ $("prev").disabled=current===0;
+ $("next").textContent=current===tasks.length-1?"Se oppsummering →":"Neste oppgave →";
+ $("taskNav").innerHTML=tasks.map((x,i)=>'<button class="task-chip '+(i===current?'active ':'')+(outcomes[x.id]?'done':'')+'" data-index="'+i+'">'+x.id+'</button>').join("");
+ document.querySelectorAll(".task-chip").forEach(b=>b.addEventListener("click",()=>{current=Number(b.dataset.index);render()}));
+ const saved=outcomes[t.id];
+ selectedOutcome=saved?.outcome||"";
+ $("observation").value=saved?.note||"";
+ $("saved").textContent=saved?"Lagret":"";
+ document.querySelectorAll(".outcome").forEach(b=>b.classList.toggle("selected",b.dataset.value===selectedOutcome));
+}
+function save(){
+ if(!selectedOutcome){$("saved").textContent="Velg et resultat først.";return}
+ outcomes[tasks[current].id]={outcome:selectedOutcome,note:$("observation").value.trim()};
+ $("saved").textContent="Lagret";
+ renderNavOnly();
+}
+function renderNavOnly(){
+ $("taskNav").innerHTML=tasks.map((x,i)=>'<button class="task-chip '+(i===current?'active ':'')+(outcomes[x.id]?'done':'')+'" data-index="'+i+'">'+x.id+'</button>').join("");
+ document.querySelectorAll(".task-chip").forEach(b=>b.addEventListener("click",()=>{current=Number(b.dataset.index);render()}));
+}
+function showSummary(){
+ $("summary").classList.add("show");
+ document.querySelector(".task-card").style.display="none";
+ document.querySelector(".record").style.display="none";
+ document.querySelectorAll(".main > .panel:not(.summary)").forEach(el=>{if(el.querySelector("#taskNav"))el.style.display="none"});
+ const rows=tasks.map(t=>{const o=outcomes[t.id];return '<div class="summary-row"><span><strong>'+t.id+'</strong> · '+t.title+(o?.note?'<br><span class="muted">'+escapeHtml(o.note)+'</span>':'')+'</span><span class="pill">'+(o?.outcome||"Ikke registrert")+'</span></div>'}).join("");
+ $("summaryList").innerHTML=rows;
+ const needs=tasks.filter(t=>!outcomes[t.id]||["Forklaring","Ikke mestret"].includes(outcomes[t.id].outcome)).map(t=>t.id);
+ $("nextStep").innerHTML="<strong>Forslag til neste økt</strong><br>"+(needs.length?"Repeter eller gi en ny variant av: "+needs.join(", ")+".":"Alle oppgavene er registrert. Vurder en vanskeligere variant eller en kort kontrolloppgave.")+"<br><span class='muted'>Dette er en enkel regelbasert oppsummering av registreringene, ikke en AI-vurdering.</span>";
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function back(){
+ $("summary").classList.remove("show");document.querySelector(".task-card").style.display="";
+ document.querySelector(".record").style.display="";
+ document.querySelectorAll(".main > .panel:not(.summary)").forEach(el=>{if(el.querySelector("#taskNav"))el.style.display=""});
+}
+document.querySelectorAll(".outcome").forEach(b=>b.addEventListener("click",()=>{selectedOutcome=b.dataset.value;document.querySelectorAll(".outcome").forEach(x=>x.classList.toggle("selected",x===b));$("saved").textContent="Ikke lagret ennå"}));
+$("save").addEventListener("click",save);
+$("prev").addEventListener("click",()=>{if(current>0){current--;render()}});
+$("next").addEventListener("click",()=>{if(current<tasks.length-1){current++;render()}else showSummary()});
+$("summaryTop").addEventListener("click",showSummary);$("backToLesson").addEventListener("click",back);
+$("studentMode").addEventListener("change",e=>document.body.classList.toggle("student",e.target.checked));
+render();
+</script>
+</body>
+</html>

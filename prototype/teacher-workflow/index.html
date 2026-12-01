@@ -14,7 +14,7 @@
 .layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px;align-items:start}
 .panel{background:#fff;border:1px solid #e2e7ef;border-radius:13px;padding:18px;box-shadow:0 2px 8px #1b2a4408}
 .panel h2{font-size:15px;margin:0 0 14px}.profile{display:flex;align-items:center;gap:11px;margin-bottom:15px}.avatar{width:40px;height:40px;border-radius:50%;background:#e5edff;color:#2458c6;display:grid;place-items:center;font-weight:800}
-.profile strong{display:block;font-size:14px}.profile small{color:#798397}.goal{padding:10px 0;border-top:1px solid #edf0f5;font-size:13px;display:flex;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:#e0a12f;margin-top:5px;flex:none}.note{background:#f6f8fc;border-radius:9px;padding:11px;font-size:13px;line-height:1.5;color:#4c586d;margin-top:12px}
+.profile strong{display:block;font-size:14px}.profile small{color:#798397}.goal{padding:10px 0;border-top:1px solid #edf0f5;font-size:13px;display:flex;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:#e0a12f;margin-top:5px;flex:none}.history-item{padding:9px 0;border-top:1px solid #edf0f5;font-size:13px;line-height:1.45}.note{background:#f6f8fc;border-radius:9px;padding:11px;font-size:13px;line-height:1.5;color:#4c586d;margin-top:12px}
 .main{display:flex;flex-direction:column;gap:16px}.lesson-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.lesson-head h2{margin:0}.progress{font-size:12px;color:#667085}
 .task-nav{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 0}.task-chip{border:1px solid #dce2eb;background:#fff;border-radius:8px;padding:7px 10px;font-size:12px;color:#526075}.task-chip.active{background:#eaf0ff;border-color:#7d9ce7;color:#194aa9}.task-chip.done:after{content:" ✓";color:#16834a;font-weight:800}
 .task-card{border:1px solid #e1e6ef;border-radius:12px;overflow:hidden}.task-top{padding:15px 18px;background:#fafbfe;border-bottom:1px solid #e9edf3;display:flex;justify-content:space-between;gap:10px}.task-id{font-size:12px;font-weight:750;color:#2458c6}.task-title{font-weight:750;margin-top:4px}.task-body{padding:22px 20px;min-height:170px;font-size:16px;line-height:1.7}.math{font-family:Georgia,serif;font-size:21px;text-align:center;margin:18px 0;color:#111827}.task-foot{padding:13px 18px;border-top:1px solid #edf0f5;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -45,6 +45,28 @@ body.student .student-banner{display:block}body.student .teacher-private{display
       <div class="goal"><span class="dot"></span><span>Forklare skjæringspunkt og enkel numerisk metode.</span></div>
       <div class="note"><strong>Sist observert</strong><br>Rutineoppgaver går raskt. Trenger mer trening i å tegne parabel uten digital hjelp og velge metode selvstendig.</div>
       <div class="teacher-private" style="margin-top:15px"><div class="muted">Pilotregel</div><div style="font-size:12px;color:#697386;margin-top:5px">Kun syntetiske data. Ingen ekte elevopplysninger lagres.</div></div>
+
+      <section class="panel" style="margin-top:16px">
+        <div class="lesson-head"><h2>Elevhistorikk</h2><span class="pill">T-matte · 1T</span></div>
+        <p class="muted" style="margin:6px 0 12px">Faglig kontekst og siste dokumenterte vurdering. Anonymisert pilotdata.</p>
+        <div class="note" style="margin:0 0 12px"><strong>Faglig bakgrunn</strong><br>Eleven regner raskt og behersker kvadratsetningene. Er usikker og blander begreper. Trenger særlig trening i faktorisering, nullpunkter, verditabeller, graftegning og å velge metode selvstendig.</div>
+        <h3 style="font-size:13px;margin:12px 0 8px">Tentamen / kapittel 2-prøve · 1. desember 2026</h3>
+        <div class="history-item"><div><strong>Oppgave 3a · Brøk-likning</strong><div class="muted">Kunne ikke løse likningen</div><div class="math" style="font-size:17px;margin:7px 0">(2 − x)/6 + (2x + 1)/4 = 1</div><span class="pill">Trenger oppfølging</span></div></div>
+        <div class="history-item"><div><strong>Oppgave 3b · Andregradslikning</strong><div class="muted">Løste med abc-formelen</div><span class="pill">Mestret</span></div></div>
+        <div class="history-item"><div><strong>Oppgave 3c · Produktregelen</strong><div class="muted">Gikk fint</div><span class="pill">Mestret</span></div></div>
+        <div class="history-item"><div><strong>Oppgave 4</strong><div class="muted">Resultat må kompletteres etter lærerens notater.</div><span class="pill">Ikke ferdig registrert</span></div></div>
+        <div class="divider" style="height:1px;background:#edf0f5;margin:14px 0"></div>
+        <h3 style="font-size:13px;margin:0 0 8px">Plan for neste time</h3>
+        <ul style="font-size:13px;color:#536075;line-height:1.6;margin:0;padding-left:18px">
+          <li>Repetere brøk-likninger og kontrollere regning med fellesnevner.</li>
+          <li>Be eleven forklare metodevalg, ikke bare regne raskt.</li>
+          <li>Kontrollere faktorisering/nullpunkter og koblingen mellom uttrykk og graf.</li>
+        </ul>
+        <label style="display:block;font-size:12px;font-weight:700;margin-top:14px">Lærerens nye notat</label>
+        <textarea id="historyNote" placeholder="Skriv kort hva du observerer i dag. Notatet lagres lokalt i denne nettleseren."></textarea>
+        <div class="record-actions"><span class="saved" id="historySaved"></span><button class="button primary" id="saveHistory">Lagre notat</button></div>
+        <div id="historyLog" style="display:grid;gap:7px;margin-top:10px"></div>
+      </section>
     </aside>
     <main class="main">
       <section class="panel">
@@ -88,8 +110,21 @@ const tasks=[
  {id:"3.3.1",title:"Skjæringspunkt mellom to grafer",topic:"Funksjoner og likninger",body:'Vi har funksjonene <div class="math">f(x) = x² − 4 &nbsp;&nbsp; g(x) = 2x − 4</div>a) Tegn begge grafene i samme koordinatsystem.<br>b) Les av omtrent hvor grafene skjærer hverandre.<br>c) Finn skjæringspunktene nøyaktig ved å løse f(x) = g(x).',answer:"x² − 4 = 2x − 4 ⇒ x(x − 2) = 0. Dermed x = 0 eller x = 2. Skjæringspunktene er (0, −4) og (2, 0).",focus:"Forstår eleven at skjæringspunktenes x-koordinater finnes ved å sette funksjonene lik hverandre?",source:"Kilde: tmatte · Ny pilotoppgave 3.3.1"}
 ];
 const outcomes={};
+const HISTORY_KEY="math-platform-elev5-history-v1";
+let historyEntries=[];
+try{historyEntries=JSON.parse(localStorage.getItem(HISTORY_KEY)||"[]")}catch(e){historyEntries=[]}
 let current=0, selectedOutcome="";
 const $=id=>document.getElementById(id);
+function renderHistory(){
+ $("historyLog").innerHTML=historyEntries.map((entry,i)=>'<div class="history-item"><div class="muted">'+escapeHtml(entry.date)+'</div>'+escapeHtml(entry.note)+'</div>').join("");
+}
+function saveHistory(){
+ const note=$("historyNote").value.trim();
+ if(!note){$("historySaved").textContent="Skriv et notat først.";return}
+ historyEntries.unshift({date:new Date().toLocaleString("no-NO"),note});
+ try{localStorage.setItem(HISTORY_KEY,JSON.stringify(historyEntries));$("historyNote").value="";$("historySaved").textContent="Lagret på denne enheten.";renderHistory()}
+ catch(e){$("historySaved").textContent="Kunne ikke lagre lokalt i nettleseren."}
+}
 function render(){
  const t=tasks[current];
  $("taskId").textContent="OPPGAVE "+t.id;
@@ -143,6 +178,8 @@ $("prev").addEventListener("click",()=>{if(current>0){current--;render()}});
 $("next").addEventListener("click",()=>{if(current<tasks.length-1){current++;render()}else showSummary()});
 $("summaryTop").addEventListener("click",showSummary);$("backToLesson").addEventListener("click",back);
 $("studentMode").addEventListener("change",e=>document.body.classList.toggle("student",e.target.checked));
+$("saveHistory").addEventListener("click",saveHistory);
+renderHistory();
 render();
 </script>
 </body>

@@ -1,6 +1,6 @@
 # Bokspesifikke beslutninger: T-matte
 
-Dette dokumentet samler valg som er gjort for T-matte-boka. De er ikke automatisk universelle for alle fag.
+Dette dokumentet samler valg som er gjort for T-matte-boka. De er ikke automatisk universelle for alle fag. Felles regler for kapittelstruktur og fasit står i [bokstrukturstandarden](../book-structure.md).
 
 ## Kapittel 2 – Algebra
 
@@ -13,7 +13,7 @@ Dette dokumentet samler valg som er gjort for T-matte-boka. De er ikke automatis
 
 - Blandede algebraoppgaver kan organiseres etter vanskelighetsgrad i stedet for tema.
 - Tidligere brukt progresjon: grunnleggende, mot karakter 4, mot karakter 5–6 og ekstra utfordring.
-- Fasit plasseres samlet nederst per nivå når det gir best oversikt.
+- **Fasit for et blandet oppgavesett kan samles etter hele settet**, gruppert per nivå når dette gir best oversikt. Dette er et eksplisitt unntak fra hovedregelen om fasit rett etter hver oppgave. Unntaket skal ikke brukes på vanlige oppgaver i et teoridelkapittel uten pedagogisk grunn.
 
 ## Visuell praksis
 

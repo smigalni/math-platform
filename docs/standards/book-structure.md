@@ -75,6 +75,18 @@ En separat fasitside for et helt kapittel er ikke automatisk standard bare fordi
 - Ikke la foreldreløse sider, døde lenker eller uforklarte nummerhull bli stående.
 - Filnavn, sidetitler, navigasjonstekst og nummerering skal samsvare.
 
+### 5.1 Høyre innholdsfortegnelse på en side
+
+Høyre innholdsfortegnelse (sideinnhold/TOC) skal vise delkapitlets faglige struktur, ikke være en liste over hver enkelt oppgave eller fasit.
+
+- Bruk vanlige Markdown-overskrifter for faglige seksjoner, for eksempel teori, eksempler, oppgaver og oppsummering.
+- Samle oppgaveboksene under én overskrift, normalt `## Oppgaver` eller en tilsvarende faglig overskrift.
+- Oppgaver skal skrives som admonitions, for eksempel `!!! question "Oppgave 2.3.4 – …"`, ikke som Markdown-overskrifter (`#`, `##`, `###`).
+- Fasit skal stå rett etter oppgaven i en skjult/sammenleggbar `??? note "Fasit – oppgave 2.3.4"`-boks. Fasitbokser skal ikke opprettes som overskrifter.
+- Ikke bruk overskriftsnivåer for å få oppgavenummer eller fasit inn i høyre innholdsfortegnelse.
+- Høyre innholdsfortegnelse skal normalt vise overskriftsnivåene 2–3. Den skal ikke vise individuelle oppgavenummer, deloppgaver eller fasittitler.
+- Kontroller den ferdigbygde siden: høyre innholdsfortegnelse skal ha en samlet inngang til oppgaveseksjonen, mens oppgaver og fasiter finnes i selve siden.
+
 ## 6. Bevaring ved strukturendringer
 
 - Bevar teori, eksempler, oppgaver, fasiter, figurer, oppgavenumre og ID-er.

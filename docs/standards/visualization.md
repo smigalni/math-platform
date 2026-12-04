@@ -174,3 +174,15 @@ Ta systemet i bruk i de andre bøkene først når piloten er bestått. Hver bok 
 Forfatteren/redaktøren skal kunne beskrive den matematiske hensikten og kontrollere faglig kvalitet. Utviklings- og QA-arbeidet skal håndtere implementasjon, rendering, test, feilsøking og dokumentasjon.
 
 Ikke be brukeren om å reviewe en figur som ikke er teknisk testet. Ikke endre eksisterende kapittelinnhold som bieffekt av å innføre eller reparere visualiseringssystemet.
+
+## 10. Punktmarkører, etiketter og kollisjoner
+
+Punkter og tekst skal aldri plasseres slik at de treffer eller skjuler akser, grafkurver, andre markører eller hverandre.
+
+- Plasser punktetiketter med tydelig avstand fra markøren. Ikke legg teksten rett oppå punktet eller grafkurven.
+- Plasser akseetiketter og tall utenfor akselinjen, med nok luft til at de ikke berører linjen, pilspissen eller hverandre.
+- Når et punkt ligger på eller nær en akse, skal etiketten flyttes til et ledig område. Bruk eventuelt en kort hjelpelinje/lederlinje, men ikke la den forveksles med grafen.
+- Unngå at etiketter eller markører skjuler skjæringspunkter, nullpunkter, topp-/bunnpunkter eller andre matematiske trekk som eleven skal lese.
+- Hvis flere punkter eller etiketter ligger tett, flytt etikettene, forkort teksten eller bruk en forklarende nøkkel utenfor koordinatsystemet. Behold tydelig kobling mellom punkt og etikett.
+- Kontroller grafens matematiske koordinater mot funksjonsuttrykket og skalaen. Markører skal ligge nøyaktig på de oppgitte punktene; etiketter skal vise riktige koordinater.
+- Kollisjonskontroll inngår i visuell review for skjerm og utskrift. En figur med overlappende etiketter, punkter eller akser skal ikke godkjennes.

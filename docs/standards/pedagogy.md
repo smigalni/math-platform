@@ -1,6 +1,6 @@
 # Pedagogiske standarder
 
-Dette er felles utgangspunkt. Hver bok kan ha fagspesifikke tillegg, men avvik skal være bevisste.
+Dette er felles utgangspunkt. Hver bok kan ha fagspesifikke tillegg, men avvik skal være bevisste. For kapittelstruktur og fasitplassering gjelder den bindende [standarden for bokstruktur](book-structure.md).
 
 ## Grunnmønster for en læringsseksjon
 
@@ -11,7 +11,7 @@ En seksjon bør, når det passer fagstoffet, følge denne rekkefølgen:
 3. Viktige regler og formler tydelig framhevet.
 4. Gjennomarbeidede eksempler med mellomregning og forklaring.
 5. Oppgaver som tester nettopp stoffet i seksjonen.
-6. Fasit eller løsningsforslag som viser metode, ikke bare sluttresultat.
+6. Fasit/løsningsforslag etter oppgavene, plassert etter den felles bokstrukturstandarden.
 
 Ikke press inn alle elementene dersom det gjør framstillingen kunstig. Hold forklaringene konsise og relevante.
 
@@ -30,7 +30,7 @@ Ikke press inn alle elementene dersom det gjør framstillingen kunstig. Hold for
 - Bruk vanskelighetsmerking når eleven skal kunne velge nivå eller når oppgavesettet er blandet.
 - Ikke legg vanskelighetsmerking på hver enkelt oppgave i en vanlig teoriseksjon dersom det ikke gir pedagogisk verdi.
 - En blandet oppgavesamling kan grupperes etter vanskelighetsgrad i stedet for tema, slik at eleven må velge metode selv.
-- Fasit skal være tilgjengelig uten å dominere elevens første møte med oppgaven.
+- Fasit skal være tilgjengelig uten å dominere elevens første møte med oppgaven. Standardplassering og tillatte unntak er definert i bokstrukturstandarden.
 
 ## Programmering i matematikkbøker
 

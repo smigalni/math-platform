@@ -128,13 +128,26 @@ Automatiske kontroller skal brukes der det er mulig, men erstatter ikke matemati
 
 ## 10. Fast avslutning på hvert kapittel
 
-Hvert kapittel skal avsluttes med egne, tydelig navngitte deler i denne faste rekkefølgen:
+Hvert kapittel skal avsluttes med fire egne, tydelig navngitte deler i denne faste rekkefølgen:
 
-1. **Blandede oppgaver** – oppgaver som krever at eleven velger metode på tvers av kapittelets delkapitler.
-2. **Kapitteltest** – et sammenhengende prøvesett som dekker kapittelets læringsmål.
-3. **Formelsamling** – kapittelets sentrale formler, regler og vilkår samlet til repetisjon.
+1. **Blandede oppgaver** – oppgaver på tvers av hele kapittelet. Eleven skal selv velge metode og kombinere begreper og ferdigheter fra flere delkapitler.
+2. **Kapittelprøve** – et sammenhengende prøvesett som dekker kapittelets læringsmål og gir eleven realistisk trening til skriftlig vurdering.
+3. **Forberedelse til muntlig** – en egen del som trener eleven i å forklare begreper, regler, framgangsmåter og sammenhenger med egne ord, vise eksempler, tolke resultater og svare på oppfølgingsspørsmål. Denne delen er obligatorisk og må ikke utelates.
+4. **Formeloversikt** – kapittelets sentrale formler, regler, definisjoner, vilkår og notasjon samlet til repetisjon. Formeloversikten skal være siste del av kapittelet.
 
-Rekkefølgen er bindende for alle kapitler og bokprosjekter. Ikke legg oppsummering, fasit, prøveforberedelse eller andre egne navigasjonspunkter mellom disse tre delene. Fasit til blandede oppgaver og kapitteltest følger denne standardens fasitregel og skal være tydelig skilt fra oppgavene. Formelsamlingen skal være siste del av kapittelet.
+Rekkefølgen er bindende for alle kapitler og bokprosjekter. Alle fire delene skal være egne sider og egne navigasjonspunkter i kapittelstrukturen. Ikke legg oppsummering, fasit eller andre egne navigasjonspunkter mellom disse fire delene. En kort oppsummering kan integreres i formeloversikten, men skal ikke erstatte noen av de fire delene.
+
+Blandede oppgaver skal dekke hele kapittelet, ikke bare siste delkapittel. Kapittelprøven skal ha tydelig oppgaveinndeling og oppgavene skal dekke læringsmålene. Muntlig forberedelse skal inneholde konkrete muntlige spørsmål/oppgaver og kjennetegn på gode forklaringer. Formeloversikten skal være faglig kontrollert og angi nødvendige betingelser og begrensninger.
+
+### 10.1 Programmering i et matematikkapittel
+
+- Programmeringsdelen skal hete **Programmering** – ikke «Programmering med løkker», «Programmering og …» eller et kapittelspesifikt undertema som sidetittel/navigasjonspunkt.
+- Programmering er et delkapittel i det aktuelle matematikkapittelet, ikke en løs generell introduksjon til Python.
+- Oppgavene skal bruke programmering til å løse, undersøke eller kontrollere matematiske problemer som er behandlet i hele kapittelet.
+- Programmeringsoppgavene skal trekke på kapittelets egne begreper, metoder og representasjoner. Eksempler kan være å beregne, utforske mønstre, teste hypoteser, undersøke parameterverdier, lage tabeller eller kontrollere matematiske resultater.
+- Lær eleven den nødvendige programmeringssyntaksen gjennom korte, relevante eksempler. Ikke la programmeringssyntaksen overskygge det matematiske målet.
+- Oppgavene skal be eleven både forstå/endre kode og skrive egne programmer. Oppgi forventet resultat eller kontrollmulighet der det er pedagogisk nyttig.
+- Programmeringsdelen skal plasseres blant kapittelets faglige delkapitler. Den skal ikke erstatte de fire obligatoriske avslutningsdelene i punkt 10.
 
 ## 11. Faglig og visuell framstilling
 

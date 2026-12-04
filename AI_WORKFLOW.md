@@ -7,7 +7,7 @@ AI skal bidra til å få arbeidet gjort og samtidig forklare relevante teknologi
 ## Før AI endrer noe
 
 1. Les README og relevante prosjektinstruksjoner.
-2. Finn gjeldende standarder og tidligere beslutninger.
+2. Finn gjeldende standarder og tidligere beslutninger. For bokarbeid skal minst `docs/standards/book-structure.md`, `pedagogy.md`, `design.md` og `quality.md` leses, i tillegg til relevante visualiserings- og bokspesifikke standarder.
 3. Undersøk eksisterende implementasjon før du foreslår en ny.
 4. Avklar om endringen gjelder plattformen, en bestemt bok eller begge.
 5. Lag en konkret plan før større endringer.
@@ -16,6 +16,7 @@ AI skal bidra til å få arbeidet gjort og samtidig forklare relevante teknologi
 
 - Følg dokumenterte standarder.
 - Ikke finn opp nye konvensjoner hvis en eksisterende standard dekker behovet.
+- Ikke spør brukeren om valg som allerede er dokumentert. Ved motstrid: følg forrangsreglene i den aktuelle standarden og dokumenter nødvendig avvik.
 - Skill mellom bekreftede fakta, antakelser og forslag.
 - Ved matematikk: kontroller utregninger og svar uavhengig.
 - Ved design: kontroller faktisk rendering, ikke bare Markdown-kilden.

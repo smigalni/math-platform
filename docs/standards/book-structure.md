@@ -112,3 +112,25 @@ Automatiske kontroller skal brukes der det er mulig, men erstatter ikke matemati
 - Bokspesifikke dokumenter kan presisere faglige valg, men kan ikke stille en motstridende regel om struktur eller fasit uten å dokumentere et eksplisitt unntak.
 - Et avvik skal beskrive hva som avviker, hvorfor det er nødvendig, hvilke kapitler/oppgavesett det gjelder, og hvordan det kontrolleres.
 - Nye bok-repositorier skal lenke til denne standarden i sine prosjektinstrukser. Ikke kopier og vedlikehold en uavhengig versjon uten en bevisst beslutning.
+
+
+## 10. Fast avslutning på hvert kapittel
+
+Hvert kapittel skal avsluttes med egne, tydelig navngitte deler i denne faste rekkefølgen:
+
+1. **Blandede oppgaver** – oppgaver som krever at eleven velger metode på tvers av kapittelets delkapitler.
+2. **Kapitteltest** – et sammenhengende prøvesett som dekker kapittelets læringsmål.
+3. **Formelsamling** – kapittelets sentrale formler, regler og vilkår samlet til repetisjon.
+
+Rekkefølgen er bindende for alle kapitler og bokprosjekter. Ikke legg oppsummering, fasit, prøveforberedelse eller andre egne navigasjonspunkter mellom disse tre delene. Fasit til blandede oppgaver og kapitteltest følger denne standardens fasitregel og skal være tydelig skilt fra oppgavene. Formelsamlingen skal være siste del av kapittelet.
+
+## 11. Faglig og visuell framstilling
+
+- Når en matematisk sammenheng kan vises geometrisk eller grafisk, bruk en korrekt, lesbar figur i tillegg til forklaring og formel.
+- Forklar formler med ord: hva symbolene betyr, hvordan uttrykket beskriver mønsteret/sammenhengen, og hvorfor det virker. Ikke presenter formelen alene som erstatning for forklaring.
+- Figurtall skal introduseres med konkrete figurer av de første trinnene, deretter beskrives mønsteret med ord og en generell formel. Oppgaver om figurtall skal ha relevante figurer, ikke bare tekst som ber eleven forestille seg mønsteret.
+- Kvadratsetningene skal ha geometriske/grafiske bevis som viser arealene/leddene. Bevisene skal dekke alle tre kvadratsetningene og forklare hvordan delarealene gir uttrykkene.
+- Fullstendig kvadrat skal undervises eksplisitt med visuell eller geometrisk forklaring, trinnvis algebraisk metode og gjennomarbeidet eksempel.
+- Ved introduksjon av funksjoner og ved funksjonsoppgaver skal det være en tilhørende tegning/graf når den er faglig relevant. Funksjonsuttrykk, verditabell og graf skal knyttes sammen.
+- For T-matte gjelder i denne boka at naturlige tall skrives som \(\\mathbb N=\\{1,2,3,\\ldots\\}\\). Ikke bruk \(\\mathbb N_0\) eller notasjon for naturlige tall som inkluderer null; skriv null separat når det trengs.
+- Før levering skal visuelle forklaringer kontrolleres for matematisk korrekthet, lesbarhet, samsvar med tekst/formler og at de faktisk støtter forståelsen.

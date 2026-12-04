@@ -16,6 +16,7 @@ Prosjektet er i etableringsfasen. Før vi videreutvikler lærebokinnhold, dokume
 - [AI-besvarelsesanalysator — kravspesifikasjon v0.1](docs/product/ai-answer-analyzer-v0.1.md)
 - [Visjon](VISION.md)
 - [Prinsipper og beslutninger](PRINCIPLES.md)
+- [Bokstruktur og fasit – felles standard](docs/standards/book-structure.md)
 - [Pedagogiske standarder](docs/standards/pedagogy.md)
 - [Designstandarder](docs/standards/design.md)
 - [Visualiseringsstandarder](docs/standards/visualization.md)

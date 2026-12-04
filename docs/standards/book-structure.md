@@ -1,0 +1,114 @@
+# Felles standard for bokstruktur og fasit
+
+**Status:** Felles arbeidsstandard for alle matematikkbøker.  
+**Omfang:** R-matte, T-matte, ungdomstrinnet og nye bokprosjekter.  
+**Eierskap:** Denne filen er autoritativ. Bok-repositorier skal lenke hit og bare dokumentere reelle, begrunnede avvik lokalt.
+
+## 1. Grunnhierarki
+
+Alle bøker skal ha en tydelig og forutsigbar struktur:
+
+**Hjem → fag/bok → kapitteloversikt → kapittel → delkapittel/tema → teori, eksempler og oppgaver.**
+
+- Hvert kapittel skal ha en egen mappe.
+- Hvert kapittel skal ha en `index.md` som fungerer som kapittelinngang.
+- Kapittelinngangen skal inneholde tittel, kort introduksjon, læringsmål og lenker til delkapitlene.
+- Hvert delkapittel/tema som skal være et eget navigasjonspunkt, skal ha sin egen Markdown-fil.
+- Navigasjonen skal følge faglig rekkefølge og bruke samme hierarki gjennom hele boka.
+- Fasit, kapitteloppsummering, prøveforberedelse og andre større ressurser skal være egne sider bare når de har en tydelig selvstendig funksjon.
+- Ikke samle et helt kapittel i én monolittisk Markdown-fil når boka ellers bruker separate delkapittelsider.
+- Ikke opprett separate elev- og lærerhefter som standard. Boka skal være én integrert bok med kontrollert tilgang til lærer-/fasitstoff.
+
+## 2. Standardrekkefølge i et delkapittel
+
+Bruk følgende rekkefølge når den passer fagstoffet:
+
+1. Kort introduksjon og læringsmål ved behov.
+2. Teori, begreper og definisjoner.
+3. Regler og formler.
+4. Gjennomarbeidede eksempler.
+5. Elevoppgaver som bygger på stoffet.
+6. Fasit/løsningsforslag knyttet til oppgavene, etter regelen i kapittel 3.
+
+Ikke press inn elementer som ikke har en faglig funksjon. Oppgaver skal ikke kreve metoder som ennå ikke er introdusert, med mindre oppgaven uttrykkelig er repetisjon eller utfordring.
+
+## 3. Fasit – bindende hovedregel
+
+**Standardplassering: Fasit skal stå rett etter oppgaven den hører til, i en egen skjult/sammenleggbar fasitboks.**
+
+- Bruk en sammenleggbar boks, for eksempel `??? note "Fasit – 2.3.4"`, rett etter den aktuelle oppgaven.
+- Fasitboksen skal ha nøyaktig samme oppgave-ID som oppgaven.
+- Fasit skal ikke stå før oppgaven, blandes inn i oppgaveteksten eller vises åpent som standard.
+- Vis tilstrekkelig metode og mellomregning når oppgaven krever utregning, begrunnelse eller bevis. Et rent sluttresultat er bare tilstrekkelig når oppgaven faktisk tester et kort svar.
+- Deloppgavene i fasiten skal følge samme rekkefølge og bokstavmerking som oppgaven.
+- Endelige svar skal formateres etter felles designstandard.
+- Ikke flytt fasit til en annen side eller et annet delkapittel uten en dokumentert pedagogisk grunn.
+
+### Tillatt unntak: samlet fasit for et helt oppgavesett
+
+For et bevisst blandet oppgavesett, en kapittelprøve eller en oppgavesamling der eleven først skal løse hele settet uten å møte fasiten underveis, kan fasiten samles på en egen side eller i en tydelig avsluttende fasitdel.
+
+Da gjelder alle disse kravene:
+
+- Fasitdelen kommer etter samtlige oppgaver i det aktuelle settet.
+- Fasit følger oppgavenes nummerering og rekkefølge, eventuelt gruppert etter de nivåene som er brukt i oppgavesettet.
+- Hver fasit har entydig oppgave-ID.
+- Det skal være tydelig for eleven hvor oppgavesettet slutter og fasiten begynner.
+- Unntaket skal brukes konsekvent for hele det aktuelle settet, ikke blandes tilfeldig med inline-fasit.
+
+En separat fasitside for et helt kapittel er ikke automatisk standard bare fordi den er enkel å produsere. Velg den bare når kapittelets oppgaver er utformet som et samlet sett, eller når det er et bevisst redaksjonelt valg.
+
+## 4. Oppgaver og nummerering
+
+- Hver oppgave skal ha én stabil og entydig ID i formatet som bokas nummereringssystem bruker, normalt `kapittel.delkapittel.løpenummer`.
+- Oppgavenummer skal være unike innenfor boka og samsvare med fasit, figurer, interne lenker og oppgaveoversikter.
+- Deloppgaver skal stå på hver sin linje med bokstavmerking (`a)`, `b)`, `c)`).
+- Oppgaver rett etter teori skal primært teste det aktuelle delkapittelet.
+- Blandede oppgavesett skal komme etter at relevante metoder er introdusert, og skal kreve at eleven velger metode selv.
+- Ikke endre oppgavenummer eller ID-er ved ren flytting, oppdeling eller omstrukturering.
+
+## 5. Navigasjon og filstruktur
+
+- Navigasjonspunkter skal peke til faktiske Markdown-filer, ikke til ankre eller dupliserte mål.
+- Kapitteloversikten skal gi enkel vei til alle delkapitler og tilbake til kapittelet.
+- Oppdater kapittelindeks, overordnet kapitteloversikt, internlenker og navigasjonskonfigurasjon samtidig når strukturen endres.
+- Ikke la foreldreløse sider, døde lenker eller uforklarte nummerhull bli stående.
+- Filnavn, sidetitler, navigasjonstekst og nummerering skal samsvare.
+
+## 6. Bevaring ved strukturendringer
+
+- Bevar teori, eksempler, oppgaver, fasiter, figurer, oppgavenumre og ID-er.
+- Oppdeling eller flytting er en strukturell endring, ikke en anledning til å skrive om eller regenerere faginnhold.
+- Før endring: kartlegg kildefiler, lenker, oppgavenumre og fasiter.
+- Etter endring: kontroller at alt innhold finnes nøyaktig én gang, at alle fasiter fortsatt peker til riktig oppgave, og at alle lenker og navigasjonspunkter virker.
+- Hvis innhold ser ut til å mangle, stopp og rapporter det. Ikke fyll inn ved å gjenskape hele kapitler.
+
+## 7. Utskrift og digital visning
+
+- Nettversjon og utskriftsversjon skal inneholde samme faglige innhold.
+- Skjult fasit skal være tilgjengelig i digital visning og kunne skrives ut separat eller inkluderes bevisst i lærer-/fasitutskrift.
+- Elevutskrift skal kunne lages uten fasit.
+- Ved utskrift skal oppgaver ha tilstrekkelig arbeidsplass, og figurer, formler, nummerering og overskrifter skal være lesbare.
+- Kontroller at sammenleggbare fasitbokser ikke forsvinner eller blir feilaktig åpne/lukkede i PDF.
+
+## 8. Kontroll før levering
+
+Kontroller alltid:
+
+1. At kapittel- og delkapittelstrukturen følger hierarkiet.
+2. At hver oppgave har riktig og unik ID.
+3. At hver oppgave har fasit på riktig sted, eller at et dokumentert unntak for samlet fasit gjelder.
+4. At fasitens ID, deloppgaver, svar og metode samsvarer med oppgaven.
+5. At navigasjon, filstier, interne lenker og oppgaveoversikter peker riktig.
+6. At innhold ikke er mistet eller duplisert ved flytting.
+7. At nettvisning og utskrift viser oppgaver og fasit på tilsiktet måte.
+
+Automatiske kontroller skal brukes der det er mulig, men erstatter ikke matematisk, pedagogisk og visuell kontroll.
+
+## 9. Forrang og avvik
+
+- Denne filen styrer felles bokstruktur og plassering av fasit.
+- `pedagogy.md`, `design.md`, `quality.md` og `visualization.md` utfyller standarden på sine områder.
+- Bokspesifikke dokumenter kan presisere faglige valg, men kan ikke stille en motstridende regel om struktur eller fasit uten å dokumentere et eksplisitt unntak.
+- Et avvik skal beskrive hva som avviker, hvorfor det er nødvendig, hvilke kapitler/oppgavesett det gjelder, og hvordan det kontrolleres.
+- Nye bok-repositorier skal lenke til denne standarden i sine prosjektinstrukser. Ikke kopier og vedlikehold en uavhengig versjon uten en bevisst beslutning.

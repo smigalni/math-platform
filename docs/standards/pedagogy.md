@@ -51,3 +51,18 @@ Bruk tydelige variabelnavn på norsk når det er naturlig, og forklar syntaks f�
 - Registrer hvor eleven stopper opp, misforstår eller løser oppgaven på en annen måte enn forventet.
 - Skill mellom faglige misforståelser, uklare formuleringer og visuelle/tekniske problemer.
 - Bruk funnene til å forbedre både innhold og standarder.
+
+
+## Vanlige elevutfordringer som skal møtes i læreboka
+
+Erfaringer fra undervisning skal omsettes til generell støtte i boka, ikke behandles som særbehov hos én bestemt elev. Følgende områder skal derfor ha tydelig progresjon, gjennomarbeidede eksempler og nok oppgaver til at eleven får øvd selvstendig:
+
+- **Algebra og faktorisering:** gjenkjenne felles faktor, faktorisere uttrykk, velge mellom faktorisering og andre metoder, og kontrollere svaret ved å gange ut igjen.
+- **Kvadratsetninger og fullstendig kvadrat:** forstå identitetene, kunne bruke dem begge veier, se geometrien bak leddene og bruke fullstendig kvadrat i likninger og funksjoner.
+- **Parametere og identiteter:** skille mellom å sette inn en verdi og å bevise en sammenheng som gjelder for alle tillatte verdier. Vis tydelig hva som er kjent, hva som er ukjent, og hvilke betingelser som må gjelde.
+- **Bevis og begrunnelser:** modellere korte, gyldige bevis trinn for trinn, inkludert figurtall og paritet. Ikke la eleven måtte gjette hvilket argument som forventes.
+- **Funksjoner og grafer:** koble uttrykk, verditabell og graf; trene på andregradsfunksjoners graf, topp-/bunnpunkt og symmetriakse; introdusere tredjegradsfunksjoner med konkrete grafer før mer abstrakt språk.
+- **Regneferdigheter som lett glemmes:** ta med eksplisitt repetisjon av fortegn, kvadratrøtter med både positive og negative løsninger når relevant, brøkforhold og proporsjoner.
+- **Polynomdivisjon og programmering:** gi korte repetisjonssekvenser når metoder eller kode har vært introdusert tidligere, og la eleven spore kode og forklare hva den gjør før selvstendig programmering.
+
+Oppgaver skal gradvis gå fra støttet eksempel til selvstendig valg av metode. Vanlige feil skal møtes med diagnostiske oppgaver og forklarende fasit, ikke bare flere like regneoppgaver. Ved bevis, parameteroppgaver og graflesing skal det være tydelig hva som teller som en fullgod begrunnelse.

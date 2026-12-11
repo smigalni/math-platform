@@ -113,7 +113,7 @@ Ingen av Library-filene er rettighetsklarert gjennom denne kartleggingen.
 
 - Mellomregningen gir \(a=1\) og \(b=1\).
 - Sluttlinjen oppgir likevel \(f(x)=\frac32x^3+\frac12x^2-x+2\).
-- Disse opplysningene stemmer ikke overens. Oppgaven må settes på kontrolliste og fasiten rettes i kilderepoet gjennom en egen, målrettet endring etter faglig kontroll.
+- Disse opplysningene stemmer ikke overens. Gitt de fire opplysningene i oppgaven er korrekt funksjon \(f(x)=x^3+x^2-x+2\). Oppgaven må settes på kontrolliste; kilderepoet skal rettes gjennom en egen, målrettet endring etter faglig kontroll.
 
 Oppgaven skal ikke få status **Fasit kontrollert** før dette er rettet og verifisert.
 

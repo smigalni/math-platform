@@ -111,15 +111,15 @@ Ingen av Library-filene er rettighetsklarert gjennom denne kartleggingen.
 
 **R1 oppgave 3.9.3** i `docs/r1/derivasjon/blandede-oppgaver.md` har en inkonsistent fasit:
 
-- Mellomregningen gir (a=1) og (b=1).
-- Sluttlinjen oppgir likevel (f(x)=\frac32x^3+\frac12x^2-x+2).
+- Mellomregningen gir \(a=1\) og \(b=1\).
+- Sluttlinjen oppgir likevel \(f(x)=\frac32x^3+\frac12x^2-x+2\).
 - Disse opplysningene stemmer ikke overens. Oppgaven må settes på kontrolliste og fasiten rettes i kilderepoet gjennom en egen, målrettet endring etter faglig kontroll.
 
 Oppgaven skal ikke få status **Fasit kontrollert** før dette er rettet og verifisert.
 
 ### Undervisningsobservasjon – ikke en faglig feil
 
-**R1 oppgave 2.6.4** i `docs/r1/grenseverdier/delkapittel-2-6.md` undersøker hvorfor (x=2) ikke gir en vertikal asymptote for ((x^2-4)/(x-2)). Oppgaven er prøvd i undervisning, og eleven strevde betydelig med å skille et hull fra en vertikal asymptote.
+**R1 oppgave 2.6.4** i `docs/r1/grenseverdier/delkapittel-2-6.md` undersøker hvorfor \(x=2\) ikke gir en vertikal asymptote for \((x^2-4)/(x-2)\). Oppgaven er prøvd i undervisning, og eleven strevde betydelig med å skille et hull fra en vertikal asymptote.
 
 Registrer dette som en undervisningserfaring og et behov for forkunnskaper/støtte. Det er ikke i seg selv grunnlag for å forkaste oppgaven.
 

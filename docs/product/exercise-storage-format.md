@@ -45,3 +45,18 @@ It demonstrates the metadata shape only. It is not a source exercise and is not 
 - Rights review of the two external VGS papers and other third-party material.
 
 These are deliberate next steps; the current commit establishes the data contract and a single example, not a completed searchable bank.
+
+## Validator
+
+A small command-line validator now lives in `tools/exercises/validate_exercises.py`. It checks every Markdown file matching `exercises/**/*.md` in a subject-repository clone.
+
+From the MathPlatform repository root:
+
+```bash
+python -m pip install -r tools/exercises/requirements.txt
+python tools/exercises/validate_exercises.py --repo-root ../matte
+```
+
+The validator reads YAML front matter, validates it against the shared JSON Schema and exits non-zero if any file is invalid. It reports missing or malformed front matter as errors. It does not yet import or transform source documents, generate a search index, inspect answer correctness, or decide whether rights are legally sufficient.
+
+The validator intentionally accepts a subject-repository path as an argument: MathPlatform owns the schema and validation logic, while the subject repository remains the owner of exercise content.

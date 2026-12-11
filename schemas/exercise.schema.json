@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/smigalni/math-platform/blob/main/schemas/exercise.schema.json",
+  "title": "MathPlatform Exercise",
+  "description": "Common metadata contract for exercises. YAML front matter is parsed to JSON before validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "subject",
+    "title",
+    "source",
+    "prompt",
+    "quality_status",
+    "rights_status",
+    "version"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "id": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]{2,63}$" },
+    "subject": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "chapter": {
+      "type": ["string", "null"]
+    },
+    "topic": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "skills": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "difficulty": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 7
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "origin"],
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "book",
+            "teacher_material",
+            "external_exam",
+            "school_test",
+            "chat_generated",
+            "ai_generated",
+            "synthetic_example",
+            "other"
+          ]
+        },
+        "title": { "type": ["string", "null"] },
+        "creator": { "type": ["string", "null"] },
+        "school": { "type": ["string", "null"] },
+        "date": { "type": ["string", "null"], "format": "date" },
+        "file": { "type": ["string", "null"] },
+        "page": { "type": ["integer", "null"], "minimum": 1 },
+        "task_number": { "type": ["string", "null"] },
+        "conversation_ref": { "type": ["string", "null"] }
+      }
+    },
+    "prompt": { "type": "string", "minLength": 1 },
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "alt"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "alt": { "type": "string", "minLength": 1 },
+          "caption": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "answer": { "type": ["string", "null"] },
+    "solution": { "type": ["string", "null"] },
+    "common_errors": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "quality_status": {
+      "type": "string",
+      "enum": [
+        "not_checked",
+        "answer_checked",
+        "academically_approved",
+        "classroom_tested",
+        "favorite",
+        "blocked"
+      ]
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "internal_only",
+        "permission_pending",
+        "licensed",
+        "public_domain",
+        "permission_granted",
+        "restricted"
+      ]
+    },
+    "rights_notes": { "type": ["string", "null"] },
+    "derived_from": { "type": ["string", "null"] },
+    "version": { "type": "integer", "minimum": 1 },
+    "review_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "action", "result"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "reviewer": { "type": ["string", "null"] },
+          "action": { "type": "string", "minLength": 1 },
+          "result": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "teaching_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "context", "observation"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "context": { "type": "string", "minLength": 1 },
+          "observation": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

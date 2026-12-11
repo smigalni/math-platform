@@ -151,7 +151,7 @@ Disse åtte oppgavene er eksplisitt bevart i samtalehistorikken. De skal registr
 7. ((2x-1)\ln 2=(x+2)\ln 2+3). Fasit: (x=2+\frac{3}{\ln 2}).
 8. (2^x+2^{x+1}+2^{x+2}=56). Fasit: (x=3).
 
-Fasitene er gjenfunnet fra tidligere assistentutdata, men må regnes gjennom på nytt før oppgavene får status **Fasit kontrollert**. Kontroller særlig definisjonsmengde og nullprodukt-/logaritmevilkår i oppgave 3 og 6.
+Fasitene er hentet fra tidligere assistentutdata og er ikke automatisk pålitelige. Ved ny kontroll ble to feil i de tidligere oppgitte svarene oppdaget og korrigert her: oppgave 6 har fasit \(x=4\), ikke 9, og oppgave 7 har fasit \(x=3+3/\ln 2\), ikke \(2+3/\ln 2\). Oppgave 6 viser særlig hvorfor definisjonsmengden må kontrolleres: \(x=3\) forkastes fordi \(\lg(x-3)\) ikke er definert. Alle åtte oppgaver må gjennom full kontroll før status **Fasit kontrollert**.
 
 #### Andre R1-algebraoppgaver bevart fra undervisningshistorikk
 

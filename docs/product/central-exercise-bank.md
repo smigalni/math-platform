@@ -169,8 +169,8 @@ Dette er en første kartlegging, ikke en fullstendig import eller kvalitetsgodkj
 
 ### Første konkrete kontrollfunn
 
-- **R1 oppgave 3.9.3** i `docs/r1/derivasjon/blandede-oppgaver.md` har en intern inkonsistens i fasiten. Mellomregningen gir (a=1) og (b=1), mens den avsluttende funksjonen oppgir andre koeffisienter. Oppgaven skal flagges for retting og ikke gis status 2 eller høyere før fasiten er korrigert og kontrollert.
-- **R1 oppgave 2.6.4** om ( (x^2-4)/(x-2) ) er brukt i undervisning. En elev strevde betydelig med å skille et hull fra en vertikal asymptote. Dette er en undervisningsobservasjon og et oppfølgingsbehov; det er ikke i seg selv bevis på at oppgaven er faglig feil.
+- **R1 oppgave 3.9.3** i `docs/r1/derivasjon/blandede-oppgaver.md` har en intern inkonsistens i fasiten. Mellomregningen gir \(a=1\) og \(b=1\), mens den avsluttende funksjonen oppgir andre koeffisienter. Oppgaven skal flagges for retting og ikke gis status 2 eller høyere før fasiten er korrigert og kontrollert.
+- **R1 oppgave 2.6.4** om \((x^2-4)/(x-2)\) er brukt i undervisning. En elev strevde betydelig med å skille et hull fra en vertikal asymptote. Dette er en undervisningsobservasjon og et oppfølgingsbehov; det er ikke i seg selv bevis på at oppgaven er faglig feil.
 
 ### Pilotens første mål
 
